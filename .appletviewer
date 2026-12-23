@@ -1,0 +1,5 @@
+#User-specific properties for AppletViewer
+#Mon Oct 05 15:04:32 IST 2026
+http.proxyPort=80
+package.restrict.access.sun=true
+http.proxyHost=
